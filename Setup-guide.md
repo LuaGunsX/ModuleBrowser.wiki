@@ -5,7 +5,7 @@ This wiki page covers the basics of how to run the script. You will require the 
 # Section I - Finding a Script Builder and Running Module Browser
 1. First, you will find a script builder and/or script executor that supports the "require" function.
 2. Copy and paste the require script into the text box in the executor GUI. Remember to replace "username" with your Roblox username. If you did it, it should look like this: `require(MODULEBROWSERID).function("ROBLOX")`. If you are in Void Script Builder Place 2, type "c/(ModuleBrowser require here)" in the text box in the bottom left corner and press Enter on your keyboard.
-3. Click the Execute button.
+3. Click the Execute button. If you are in Void Script Builder, skip this step.
 4. You have ran Module browser. Now we will find a script.
 # Section II - Finding a Script
 5. You have four sections: games, utilities, GUIs, and characters. Click any one you'd like.
