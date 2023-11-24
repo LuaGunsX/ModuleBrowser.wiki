@@ -1,6 +1,9 @@
 The following is a list of modules used in ModuleBrowser. These will include games, utilities, and much more. These also provide descriptions.
 # Games
 # Utilities
+## Simple Game Explorer by Moon and Courtney
+**Dex** is a game explorer and debugging suite which allows you to explore what is inside of the game. Please note that not all functions of the original script have been added due to this being a Module port.
+* require(14572394952)("Replace with username here, do not remove the quote symbols though.")
 # GUIs
 ## Chatlogs by Adiont
 **Chatlogs** is a simple script made by user Adiont, which logs the Roblox chat client even if it is private chat or team chat.
