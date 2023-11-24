@@ -2,7 +2,7 @@ The following is a list of modules used in ModuleBrowser. These will include gam
 # Games
 # Utilities
 ## Simple Game Explorer by Moon and Courtney
-**Dex** is a game explorer and debugging suite which allows you to explore what is inside of the game. Please note that not all functions of the original script have been added due to this being a Module port.
+**Simple Game Explorer**, also known as **Dex** is a game explorer and debugging suite which allows you to explore what is inside of the game. Please note that not all functions of the original script have been added due to this being a Module port.
 * require(14572394952)("Replace with username here, do not remove the quote symbols though.")
 # GUIs
 ## Chatlogs by Adiont
