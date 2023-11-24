@@ -1,0 +1,7 @@
+=List of themes=
+The following list is a list of themes that is built into ModuleBrowser.
+* Simple Dark (default) - A simple dark theme.
+* Simple Light - A simple light theme.
+* Terminal - A retro terminal theme.
+* Command Prompt - A Command Prompt-like theme.
+* Internet Explorer - A Internet Explorer-like theme.
