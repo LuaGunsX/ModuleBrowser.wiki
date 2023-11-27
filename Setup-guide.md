@@ -1,6 +1,6 @@
 This wiki page covers the basics of how to run the script. You will require the following:
 * A working Roblox client above version 0.347/version-275113b61062497d.
-* Any device except for clients that are unstable on Roblox (such as Linux, for example).
+* Any device except for clients that are unstable on Roblox (such as Linux, for example). If you are on a mobile device, check the wiki page of running scripts on a mobile device.
 * A Roblox account.
 # Section I - Finding a Script Builder and Running Module Browser
 1. First, you will find a script builder and/or script executor that supports the "require" function.
