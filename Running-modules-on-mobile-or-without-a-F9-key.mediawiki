@@ -1,14 +1,14 @@
 If you are from the setup guide and you are using a mobile device, this is for you. This will also work on computers.
-# Section I: Script Builder
-1. Join a script builder.
-2. Copy the script from the release page.
-3. Paste the script into the text box.
-4. Execute the script.
-# Section II: Custom Games
+==Section I: Script Builder==
+# Join a script builder.
+# Copy the script from the release page.
+# Paste the script into the text box.
+# Execute the script.
+==Section II: Custom Games==
 Use this if the script builder method did not work.
-5. Join your own game.
-6. Enter "/console" into chat.
-7. Select "Server". "Client" will not work because it does not support requires.
-8. Copy the script from the release page.
-9. Paste the script into the text box.
-10. Press "Enter". If you are on a mobile device with no keyboard, press Enter on the virtual keyboard.
+# Join your own game.
+# Enter "/console" into chat.
+# Select "Server". "Client" will not work because it does not support requires.
+# Copy the script from the release page.
+# Paste the script into the text box.
+# Press "Enter". If you are on a mobile device with no keyboard, press Enter on the virtual keyboard.
