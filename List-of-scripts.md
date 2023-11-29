@@ -1,5 +1,11 @@
 The following is a list of modules used in ModuleBrowser. These will include games, utilities, and much more. These also provide descriptions.
 # Games
+## Calculator Module by Marble Slabs Studios
+The Calculator module is a simple calculation module that returns the answer.
+* require(3612861635):Add("number", "number")
+* require(3612861635):Sub("number", "number")
+* require(3612861635):Mul("number", "number")
+* require(3612861635):Div("number", "number")
 # Utilities
 ## Simple Game Explorer by Moon and Courtney
 **Simple Game Explorer**, also known as **Dex** is a game explorer and debugging suite which allows you to explore what is inside of the game. Please note that not all functions of the original script have been added due to this being a Module port.
