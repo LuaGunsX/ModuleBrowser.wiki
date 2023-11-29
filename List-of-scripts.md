@@ -18,3 +18,9 @@ The Calculator module is a simple calculation module that returns the answer.
 ## Gravity Hammer by unknown user
 **Gravity Hammer** is a revamped version of the Gravity Hammer tool made by a Roblox employee. The revamped version has more features and overall fixes it.
 * require(12012115295).load("Replace with username here, do not remove the quote symbols though.")
+# Unsorted Scripts
+* require(14120823024).CarSpawner("username")
+* require(12842582212).RM("username")
+* require(13645459181).portal("username")
+* require(13124687790).Owner("username")
+* require(4324322759).load("username")
