@@ -5,3 +5,4 @@
 * Settings: `0%`
 * Themes: `0%`
 * Overall: `50%`
+* Require: `0%`
