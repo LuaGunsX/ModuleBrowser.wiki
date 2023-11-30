@@ -1,0 +1,3 @@
+* '''DON'T''' execute the script twice and/or multiple times. It will break the script.
+* '''DON'T''' execute a script that will get you blacklisted from your executor. Always research the script in the wiki before executing the script.
+* '''DO''' make sure what you are doing.
